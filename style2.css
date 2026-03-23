@@ -1,0 +1,113 @@
+@media(max-width:375px){
+     .nav-bar {
+        padding: 0px 10px;
+     }
+     .arbnb-logo img {
+      width: 100px;
+     }
+     .hero-img-section {
+   
+      flex-direction: column;
+     }
+     .hero-img-section img{
+      top: 0px;
+      margin-left: 10px;
+      
+   }
+   .main-hero-img-section img {
+      width: 100%;
+      position: relative;
+   }
+   .Bangladesh  {
+      width: 100%;
+      margin-left: 10px;
+   }
+   .location-name {
+   
+      flex-direction: column;
+      gap: 30px;
+   }
+   .convenient-location {
+     flex-direction: column;
+  }
+  .img-six img {
+   width: 100%;
+   gap: 30px;
+  }
+  .hotel {
+   margin-top: 30px;
+  }   
+  .unique {
+   margin-top: 30px;
+  } 
+  .digital-network {
+   flex-direction: column;
+   gap: 30px;
+ }  
+ .network {
+   width: 100%;
+ }
+ .nando-gulshan {
+   flex-direction: column;
+   gap: 30px;
+}
+.nando-gulshan-one {
+  width: 100%;
+}
+.nando-gulshan-last {
+  flex-direction: column;
+}
+.for-apartment{
+flex-direction: column;
+gap: 30px;
+}
+.three-quick, .quick-last-three {
+   flex-direction: column;
+   gap: 30px;
+}
+.quick-last-three  {
+   gap: 30px;
+   margin-top: 30px;
+}
+.nando-gulshan-one-one {
+  width: 100%;
+}
+.main-table {
+   /* width: 100%;
+  font-size: small; */
+  /* overflow: scroll; */
+}
+.destination-one p{
+font-size: 12px;
+padding: 0px;
+}
+.footer-navigation {
+gap: 10px;
+width: 100%;
+}
+.unites-states, .holiday, .private, .unites-kingdom, .unites-castle, .houseboat {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   /* gap: 30px; */
+   /* margin-top: -50px; */
+}
+.holiday-rental {
+   width: 100%;
+   
+}
+.bdn {
+   margin-top: 5px;
+}
+.holiday-rental {
+  flex-direction: column;
+}
+.all-bangladesh-location {
+   gap: 20px;
+   flex-direction: column;
+}
+.social-media, .inc {
+  flex-direction: column;
+}
+
+}

@@ -1,0 +1,423 @@
+* {
+    margin: 0;
+    padding:0 ;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Roboto", serif;
+    background-color: white;
+}
+
+.nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 250px;
+    /* background-color: aqua; */
+    margin: 0 auto;
+}
+.arbnb-logo img{
+    width: 150px;
+    margin-left: 10px;
+}
+.wrap-container h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+.wrap-container p {
+    margin-bottom: 15px;
+}
+.arbnb-place p {
+    margin-right: 10px;
+    font-size: 20px;
+}
+.main-content-wrapper {
+    width: 70%;
+    margin: 0 auto;
+}
+/* hero section srtart */
+.hero-img-section{
+    position: relative;
+}
+.hero-img-section img{
+   position: absolute;
+   top: 0;
+   right: 0;
+}
+.Bangladesh {
+    position: relative;
+    top: 40px;
+    border-radius: 20px ;
+    width: 500px;
+    height: 500px;
+    background-color: white;
+    box-shadow: 5px 5px 5px black;
+}
+/* hero section end */
+/* <!-- Top-rated vacation rentals in Dhaka start  --> */
+.Dhaka {
+    /* background-color: red; */
+    width: 320px;
+    height: 390px;
+    /* z-index: -1; */
+}
+
+.rentals-dhaka h2{
+    font-size: 30px;
+    font-weight: 500;
+}
+.unit {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.star-icon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+}
+.span-img-one img{
+    border-radius: 20px;
+    margin-top: 7px;
+    /* position: absolute; */
+   
+}
+.wrapper a {
+  position: absolute;
+  top: 50px;
+ 
+}
+.topper {
+    position: relative;
+}
+.ffff a {
+    position: absolute;
+    top: 50px;
+    text-decoration: none;
+    padding: 10px 25px;
+    background-color: gray;
+    border-radius: 20px;
+    color: white;
+    margin-top: -20px;
+    margin-left: 20px;
+}
+.ffff-all a {
+    position: absolute;
+    top: 50px;
+    text-decoration: none;
+    padding: 10px 25px;
+    background-color: white;
+    border-radius: 20px;
+    color: black;
+    margin-top: -20px;
+    margin-left: 20px;
+}
+.unit {
+    margin-top: 10px;
+}
+.location-name {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.top-rated-vacation {
+    margin-top: 100px;
+}
+.rentals-dhaka p {
+margin-top: 20px;
+}
+.tooper-two {
+    position: relative;
+}
+.topper-three {
+    position: relative;
+}
+.topper-four {
+    position: relative;
+}
+.span-img-three img, .span-img-four img, .span-img-five img{
+    border-radius: 20px;
+}
+/* <!-- Top-rated vacation rentals in Dhaka end --> */
+
+/* Vacation rentals for every style start */
+.vacation-rantal-container {
+    margin-top: 70px;
+}
+.img-six img {
+    width: 430px;
+    border-radius: 20px;
+}
+.vacation h2{
+    font-size: 30px;
+    font-weight: 500;
+}
+.vacation p {
+    margin-top: 15px;
+}
+.convenient-location {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+.apartments-para h4 {
+    margin-top: 10px;
+}
+.apartments-para p {
+   margin-top: 10px;
+}
+/* Vacation rentals for every style end */
+
+/* Popular amenities for Dhaka vacation rentals start */
+.digital-network {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.network{
+    padding: 40px;
+   width: 250px;
+   height: 140px;
+   border-radius: 15px;
+   background-color: white;
+   box-shadow: 5px 5px 8px black;
+}
+.kitchen-img i {
+    width: 600px;
+}
+.kitchen-para p {
+    margin-top: 15px;
+    font-size: 17px;
+    font-weight: 400;
+}
+.popular h2{
+    margin-top: 120px;
+    font-size: 30px;
+    font-weight: 500;
+}
+.digital-network {
+    margin-top: 30px;
+}
+/* Popular amenities for Dhaka vacation rentals end */
+/* Stay near Dhaka's top sights starts  */
+.nando-gulshan {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.near h2 {
+    font-size: 30px;
+    font-weight: 500;
+}
+.nando-gulshan-one {
+    margin-top: 15px;
+    width: 430px;
+    height: 140px;
+    border-radius: 15px;
+    padding: 40px 50px;
+    background-color: white;
+    box-shadow: 5px 5px 8px black;
+}
+.nando-gulshan-last {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.stay-near-dhaka {
+    margin-top: 100px;
+}
+.nando-para p {
+    margin-top: 15px;
+    color: gray;
+}
+/* Stay near Dhaka's top sights ends  */
+.other-great-vacation {
+    margin-top: 100px;
+}
+
+.for-apartment{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.img-nine img {
+    height: 250px;
+    width: 300px;
+}
+.baridhara {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-top: 30px;
+}
+.show-all-btn a{
+    margin-top: 40px;
+    padding: 20px 40px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 20px;
+    color: black;
+    border: 2px solid black;
+    display: inline-block;
+}
+.three-quick, .quick-last-three {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.three-quick {
+    margin-top: 30px;
+}
+.quick-last-three {
+    margin-top: 30px;
+}
+.nando-gulshan-one-one {
+    background-color: white;
+    border: 2px solid black;
+    width: 430px;
+    height: 140px;
+    border-radius: 20px;
+}
+.nando-heading {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.p-class p{
+    margin-left: 20px;
+}
+.quick-start {
+    margin-top: 100px;
+}
+
+/* Frequently Asked Questions start  */
+.frequently-question {
+    /* background-color: gray; */
+    margin-top: 100px;
+    height: 500px;
+}
+.Question h2 {
+   padding-top: 100px;
+}
+.main-table {
+    width: 100%;
+}
+.main-table tr { 
+    /* line-height: 60px; */
+}
+.main-table tr td {
+    border-bottom: 2px solid black;
+    position: relative;
+}
+.td-div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Frequently Asked Questions end  */
+
+/* Destinations to explore footer part start  */
+.last-footer-content {
+    width: 70%;
+    height: 800px;
+    /* background-color: antiquewhite; */
+    margin: 0 auto;
+}
+.footer-navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    border-bottom: 2px solid black;
+}
+.destination-one {
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+.destination-one:hover {
+    background-color: rgb(247, 228, 202);
+    color: gray;
+}
+.destination-one p{
+    padding: 20px 30px;
+   
+}
+.destinations h2 {
+    padding-top: 80px;
+}
+.holiday-rental {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.para-heading {
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+}
+.para-heading a {
+    text-decoration: none; 
+     color: black; 
+     font-size: 17px; 
+}
+.para-heading h5 {
+    font-size: 20px;
+}
+.all-bangladesh-location {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    margin-top: 100px;
+}
+.all-bangladesh-location a {
+    color: black;
+   font-weight: 700;
+}
+hr {
+    margin-top: 50px;
+}
+.privacey a {
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    /* display: flex; */
+    gap: 20px;
+    /* border: 2px solid black; */
+}
+.privacey a:hover {
+    border-bottom: 2px solid black;
+}
+.inc {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+.social-media {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.social {
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+    gap: 20px;
+}
+.social i {
+    font-size: 25px;
+}
+/* Destinations to explore footer part end */
